@@ -1,0 +1,39 @@
+#container {
+  background-color: rgb(193, 193, 237);
+  width: 500px;
+  /* height: 300px; */
+  border: 2px;
+  border-radius: 16px;
+}
+.input1 {
+  width: 400px;
+  height: 40px;
+}
+.add1 {
+  height: 40px;
+  width: 40px;
+}
+#big-container {
+  display: flex;
+  justify-content: center;
+}
+#p1 {
+  display: flex;
+  justify-content: center;
+}
+#p2 {
+  display: flex;
+  justify-content: center;
+}
+#h1 {
+  display: flex;
+  justify-content: center;
+}
+#check{
+  display: flex;
+}
+
+.add1{
+  background-position: center;
+ background-size: cover;
+}

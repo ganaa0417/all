@@ -1,0 +1,58 @@
+* {
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+}
+
+.image {
+  background-image: url(./image/back.png);
+  position: relative;
+  height: 80%;
+  width: 100%;
+}
+
+.hole {
+  background-image: url(./image/hole.png);
+  height: 90px;
+  width: 170px;
+  background-position: center;
+  background-size: cover;
+  position: relative;
+}
+
+#holeContainer {
+  position: absolute;
+  top: 60%;
+  left: 35%;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: 600px;
+  gap: 20px;
+}
+
+.mole {
+  background-image: url(./image/mole.png);
+  background-size: cover;
+  width: 100px;
+  height: 100px;
+  left: 30px;
+  bottom: 15px;
+  position: absolute;
+}
+.border {
+  border: 3px;
+  border-radius: 16px;
+  border-color: black;
+  border-width: 3px;
+  border-style: solid;
+  position: absolute;
+}
+.start {
+ margin-left: 100px;
+}
